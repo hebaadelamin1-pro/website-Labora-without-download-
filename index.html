@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labora · منصة المعامل الذكية</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="css/stely.css" />
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <i class="fas fa-flask"></i>
+        <span>Labora</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#ai-features">الذكاء الاصطناعي</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="تبديل الوضع">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Labora <br /><span style="color: #2a7de1;">معملك في جيبك</span></h1>
+        <p>منصة تربط المرضى بأفضل المعامل، احصل على نتائجك إلكترونياً، احجز التحاليل، واستشر الذكاء الاصطناعي لتفسير النتائج.</p>
+        <div class="hero-buttons">
+         <!--  <a href="#" class="btn primary"><i class="fas fa-download"></i> تحميل التطبيق</a> -->
+          <a href="#features" class="btn outline">اكتشف المزيد</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <i class="fas fa-microscope"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES ====== -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-star" style="color: #f9b81b;"></i> مميزات Labora</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <i class="fas fa-file-pdf"></i>
+          <h3>نتائج إلكترونية</h3>
+          <p>استلام نتائج التحاليل فور ظهورها بصيغة رقمية بدلاً من الورق، مع إمكانية مشاركتها مع طبيبك.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-calendar-check"></i>
+          <h3>حجز التحاليل</h3>
+          <p>اختر المعمل والتحليل المناسب واحجز موعدك بكل سهولة من خلال التطبيق.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>معامل قريبة</h3>
+          <p>عرض المعامل حسب منطقتك مع الأسعار والتقييمات الحقيقية من المرضى.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-home"></i>
+          <h3>زيارة منزلية</h3>
+          <p>طلب فني معمل لسحب العينة في منزلك، بدون عناء الذهاب للمعمل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== AI FEATURES ====== -->
+  <section id="ai-features" class="ai-features">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-robot" style="color: #2a7de1;"></i> مميزات الذكاء الاصطناعي</h2>
+      <div class="ai-grid">
+        <div class="ai-card">
+          <i class="fas fa-comment-dots"></i>
+          <h4>شرح النتائج</h4>
+          <p>ترجمة المصطلحات الطبية المعقدة إلى لغة بسيطة يفهمها المريض.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-exclamation-triangle"></i>
+          <h4>تحديد القيم غير الطبيعية</h4>
+          <p>إبراز القيم المرتفعة أو المنخفضة مع توصيات أولية.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-utensils"></i>
+          <h4>نظام غذائي مخصص</h4>
+          <p>اقتراح نظام غذائي مناسب بناءً على نتائج التحاليل وحالة المريض.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-user-md"></i>
+          <h4>ترشيح التخصص</h4>
+          <p>توجيه المريض إلى الطبيب أو التخصص الأنسب وفقاً للنتائج.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="contact">
+    <div class="container contact-flex">
+      <div class="contact-info">
+        <h3>انضم إلى Labora</h3>
+        <p>سجل الآن لتجربة مستقبل الرعاية المخبرية.</p>
+        <ul>
+          <li><i class="fas fa-envelope"></i> support@labora.com</li>
+          <li><i class="fas fa-phone-alt"></i> +20 100 123 4567</li>
+        </ul>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="الاسم الكامل" required />
+        <input type="email" placeholder="البريد الإلكتروني" required />
+        <textarea rows="3" placeholder="رسالتك ..."></textarea>
+        <button type="submit" class="btn primary">إرسال <i class="fas fa-arrow-left"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="container footer-flex">
+      <p>© 2026 Labora — جميع الحقوق محفوظة</p>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
